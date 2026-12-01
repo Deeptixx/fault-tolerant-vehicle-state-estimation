@@ -64,35 +64,7 @@ The adaptive EKF reduced position and speed errors in scene-0004. In scene-0005,
 
 A separate persistence-based detector experiment improved scene-0005 recall to 54.05%, but reduced precision to 58.82%. It was therefore retained as an experimental comparison rather than the primary detector.
 
-## Project Structure
 
-```text
-src/
-  data/
-  telemetry/
-  vehicle_model/
-  estimation/
-  fault_detection/
-  evaluation/
-
-scripts/
-  inspect_nuscenes.py
-  check_nuscenes_units.py
-  check_motion_alignment.py
-  check_acceleration_alignment.py
-  check_imu_orientation.py
-  run_nuscenes_ekf.py
-  run_fault_aware_ekf.py
-  evaluate_fault_detection.py
-  evaluate_persistence_detector.py
-  plot_final_evaluation.py
-
-data/
-results/
-tests/
-requirements.txt
-README.md
-```
 
 ## Setup
 
